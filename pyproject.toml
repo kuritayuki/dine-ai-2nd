@@ -1,0 +1,24 @@
+[tool.poetry]
+name = "dine-ai-2nd"
+version = "0.1.0"
+description = ""
+authors = ["kuritayuki <kurita.yuki.nt@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "3.11.10"
+pandas = "^2.2.2"
+scikit-learn = "^1.5.1"
+lightgbm = "^4.5.0"
+matplotlib = "^3.9.2"
+xgboost = "^2.1.1"
+catboost = "^1.2.7"
+torch = "^2.4.1"
+pytorch-lightning = "^2.4.0"
+pytorch-forecasting = "^1.0.0"
+lightning = "^2.4.0"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
